@@ -3,6 +3,7 @@
 .....and this is where I put those projects so everyone can see them.
 
 I'm fluent in:  *C++,  Java,  Python,  GDScript,  JavaScript,  TypeScript,  HTML/CSS,  Bash*
+Add a short random phrase to your bio or a new post, for example "verify-7f3k9" (use your own random string).
 
 <!--
 **firetdev/firetdev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
